@@ -128,22 +128,10 @@ function HomePageInner() {
   const inView = entry?.isIntersecting;
 
   useEffect(() => {
-    console.log('Infinite Scroll Check:', {
-      inView,
-      activeCategory,
-      hasCategoryNext,
-      isFetchingCategoryNext,
-      searchQuery,
-      hasSearchNext,
-      isFetchingSearchNext,
-    });
-
     if (inView) {
       if (activeCategory && hasCategoryNext && !isFetchingCategoryNext) {
-        console.log('Triggering fetchCategoryNext...');
         fetchCategoryNext();
       } else if (searchQuery && hasSearchNext && !isFetchingSearchNext) {
-        console.log('Triggering fetchSearchNext...');
         fetchSearchNext();
       }
     }

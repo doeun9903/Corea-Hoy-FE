@@ -26,7 +26,6 @@ export function LikedContentList() {
   const locale = useLocale();
   const isKo = locale === 'ko';
   const { likedContents, isLoading, isError } = useLikedContents();
-  console.log(likedContents);
   if (isLoading) {
     return (
       <section className="mb-8">
