@@ -15,10 +15,11 @@ export const useLogin = () => {
     mutationFn: googleLogin,
     onSuccess: (res) => {
       login({
-        id: res.data.user.id ?? 'id확인',
-        email: res.data.user.email ?? 'email확인',
-        name: res.data.user.nickname ?? 'name확인',
-        role: res.data.user.role ?? 'role확인',
+        id: res.data.user.id,
+        email: res.data.user.email,
+        // 닉네임은 가입 직후 비어 있을 수 있어 빈 문자열로 둔다 (화면에 임시 문구가 노출되지 않도록)
+        name: res.data.user.nickname ?? '',
+        role: res.data.user.role,
         image: res.data.user.avatarEmoji || res.data.user.image || undefined,
       });
       router.push('/');

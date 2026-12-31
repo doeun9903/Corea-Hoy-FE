@@ -15,7 +15,6 @@ export const useUpdateProfile = () => {
         avatarEmoji: preset.emoji,
         avatarColor: preset.color,
       };
-      console.log('[updateProfile] API 호출 → PUT /api/users/me', body);
       return updateProfileApi(body);
     },
     onSuccess: () => {

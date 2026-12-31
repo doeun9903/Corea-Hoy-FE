@@ -50,7 +50,6 @@ function LangDropdown({
                 onClick={() => {
                   setLanguage(code);
                   setIsLangOpen(false);
-                  console.log(`Language changed to: ${code}${label}`);
                 }}
                 className={`w-full flex justify-between items-center px-3 py-2.5 rounded-xl text-sm transition-all cursor-pointer ${
                   language === code
